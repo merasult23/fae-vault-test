@@ -1,0 +1,227 @@
+{
+  "main": {
+    "id": "9c88783982658b8f",
+    "type": "split",
+    "children": [
+      {
+        "id": "7e7ea65112c0343f",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "abd15f8ff3c3e2f0",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Graph view"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "0610247a943492a6",
+    "type": "split",
+    "children": [
+      {
+        "id": "d90e8aca360a298d",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "14e4197a0b534a31",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "1a91e2ef835bd772",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "a2372f6be35e9db0",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "79b2ad5769624635",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d0b9045f6e33325",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ec180b828583c274",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "06-Dashboards/Open-Actions.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "bb4a53a150f297b9",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "06-Dashboards/Open-Actions.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "deb75c23827012e8",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "4d6325dd8ac20f01",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "a5d251e142c39290",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "06-Dashboards/Open-Actions.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false
+    }
+  },
+  "active": "abd15f8ff3c3e2f0",
+  "lastOpenFiles": [
+    "03-Engineering/Issues/NG-24 Gateway Reset Investigation.md",
+    "06-Dashboards/Open-Actions.md",
+    "06-Dashboards/Customer-Overview.md",
+    "Archive/Customers/Northbridge Controls/2026-12-15.md",
+    "Archive/Customers/Northbridge Controls/2026-12-08.md",
+    "02-Customers/Northbridge Controls.md",
+    "04-Opportunities/Northbridge Controls NG-24 Technical Review.md",
+    "03-Engineering/Projects/NG-24 Industrial Sensor Gateway.md",
+    "03-Engineering/Learning/Distinguishing Brownout and EMI-Induced Resets.md",
+    "log.md",
+    "AGENTS.md",
+    "06-Dashboards/Technical-Issues.md",
+    "Archive/Customers/Northbridge Controls",
+    "Archive/Suppliers",
+    "Archive/Customers",
+    "01-Inbox/Suppliers",
+    "01-Inbox/Customers/Northbridge Controls",
+    "01-Inbox/Customers",
+    "03-Engineering/Issues/Northbridge Controls NG-24 Motor-Start Reset.md",
+    "01-Inbox/Northbridge Controls/2026-12-08.md",
+    "01-Inbox/Northbridge Controls/2026-12-15.md",
+    "03-Engineering/Learning/Separate Brownout and EMI Reset Causes.md",
+    "02-Customers/Northbridge Controls Ltd.md",
+    "01-Inbox/Northbridge Controls/TEST Follow-up - Northbridge Controls.md",
+    "01-Inbox/Northbridge Controls/TEST Meeting - Northbridge Controls.md",
+    "07-Templates/Meeting-Template.md",
+    "07-Templates/Issue-Template.md",
+    "07-Templates/Customer-Template.md",
+    "Untitled.md",
+    "Untitled 1.md",
+    "00-System/log.md",
+    "llm-wiki.md",
+    "03-Engineering/Learning",
+    "07-Dashboards",
+    "Archive/Northbridge Controls",
+    "00-System/log.md.tmp",
+    "Untitled.canvas"
+  ]
+}
